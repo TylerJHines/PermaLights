@@ -2,10 +2,9 @@ rules_version = '2';
 service cloud.firestore {
  match /databases/{database}/documents {
   function admin() { return request.auth != null && request.auth.token.email == 'tjames4357@gmail.com' && request.auth.token.email_verified == true && request.auth.token.firebase.sign_in_provider == 'google.com'; }
-  match /connectionTests/{uid} {
-   allow read: if admin() && request.auth.uid == uid;
-   allow create, update: if admin() && request.auth.uid == uid && request.resource.data.keys().hasOnly(['message','updatedAt']) && request.resource.data.message == 'PermaLights connection test' && request.resource.data.updatedAt == request.time;
-  }
+  match /leads/{id} { allow read: if admin(); allow create, update: if admin() && request.resource.data.demo == true; }
+  match /settings/pricing { allow read, create, update: if admin(); }
+  match /connectionTests/{uid} { allow read: if admin() && request.auth.uid == uid; allow create, update: if admin() && request.auth.uid == uid && request.resource.data.keys().hasOnly(['message','updatedAt']) && request.resource.data.message == 'PermaLights connection test' && request.resource.data.updatedAt == request.time; }
   match /{document=**} { allow read, write: if false; }
  }
 }
