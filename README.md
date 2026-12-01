@@ -1,3 +1,0 @@
-# PermaLights DM prototype
-Open index.html locally or upload it to a new GitHub repository and enable Pages from the main branch root. Use fictional information only: localStorage is not a secure CRM. The employee demo is not authentication. All send and acceptance actions are simulations. Preliminary footage is entered manually; no GIS, AI, payment, SMS or email integrations. Do not deploy on the live domain as-is.
-Test: submit a fictional lead, open Employee demo, enter footage, send preliminary, accept, enter verified footage, send final, accept final, download supplier draft. Calendar date filter uses submission and follow-up dates. Clear demo data afterward.
