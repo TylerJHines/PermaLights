@@ -1,0 +1,3 @@
+Source: Overture Maps Foundation contributors, ODbL 1.0. https://overturemaps.org/attribution/
+License: https://opendatacommons.org/licenses/odbl/1-0/
+Derived centroid/perimeter dataset from supplied Carlisle extract. Retain attribution and comply with applicable share-alike obligations before public deployment. Test only.
